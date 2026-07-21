@@ -4,7 +4,7 @@ Desktop application for managing and analyzing workforce development trainee
 assessments to recommend career pathways. Built with C# WinForms, Entity
 Framework Core, and SQLite.
 
-This was a senior design project built with a teammate. The original
+This was a senior design project built with my team. The original
 repository, maintained by my teammate, is here:
 **[gtrevn09/trainee-screening-tool](https://github.com/gtrevn09/trainee-screening-tool)**
 
